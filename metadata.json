@@ -1,0 +1,124 @@
+{
+  "project_name": "Healthify",
+  "tech_stack": {
+    "project_name": "Healthify",
+    "frontend": {
+      "framework": "React",
+      "language": "TypeScript",
+      "styling": "TailwindCSS",
+      "package_manager": "npm"
+    },
+    "backend": {
+      "framework": "FastAPI",
+      "language": "Python",
+      "orm": "SQLAlchemy"
+    },
+    "database": {
+      "db_type": "PostgreSQL",
+      "version": "15"
+    },
+    "features": [
+      "Authentication (JWT)",
+      "Docker support (Dockerfile + docker-compose)",
+      "CI/CD (GitHub Actions)",
+      "README with setup instructions",
+      "Environment variables (.env.example)"
+    ],
+    "architecture_type": "microservices",
+    "service_connection_urls": [
+      "http://api.example.com"
+    ],
+    "environments": [
+      "development",
+      "staging",
+      "production"
+    ],
+    "github_repository": "healthify"
+  },
+  "quality_score": 79.9,
+  "passed": false,
+  "files_created": 94,
+  "token_usage": {
+    "total_input_tokens": 306264,
+    "total_output_tokens": 73478,
+    "total_tokens": 379742,
+    "api_calls": 11,
+    "calls": [
+      {
+        "agent": "generator",
+        "input_tokens": 9362,
+        "output_tokens": 16000,
+        "duration_seconds": 137.4
+      },
+      {
+        "agent": "security",
+        "input_tokens": 16126,
+        "output_tokens": 1766,
+        "duration_seconds": 32.98
+      },
+      {
+        "agent": "reviewer",
+        "input_tokens": 23731,
+        "output_tokens": 2402,
+        "duration_seconds": 35.64
+      },
+      {
+        "agent": "fixer",
+        "input_tokens": 5398,
+        "output_tokens": 16000,
+        "duration_seconds": 138.5
+      },
+      {
+        "agent": "security",
+        "input_tokens": 27301,
+        "output_tokens": 1736,
+        "duration_seconds": 32.73
+      },
+      {
+        "agent": "reviewer",
+        "input_tokens": 34906,
+        "output_tokens": 4000,
+        "duration_seconds": 62.45
+      },
+      {
+        "agent": "evaluator",
+        "input_tokens": 34918,
+        "output_tokens": 604,
+        "duration_seconds": 14.97
+      },
+      {
+        "agent": "fixer",
+        "input_tokens": 27549,
+        "output_tokens": 16000,
+        "duration_seconds": 137.85
+      },
+      {
+        "agent": "evaluator",
+        "input_tokens": 44277,
+        "output_tokens": 660,
+        "duration_seconds": 16.16
+      },
+      {
+        "agent": "fixer",
+        "input_tokens": 36948,
+        "output_tokens": 13685,
+        "duration_seconds": 183.07
+      },
+      {
+        "agent": "evaluator",
+        "input_tokens": 45748,
+        "output_tokens": 625,
+        "duration_seconds": 15.57
+      }
+    ]
+  },
+  "duration_seconds": 741.81,
+  "created_at": "2026-07-09T06:15:37.868475+00:00",
+  "enhancements": {
+    "parallel_review": true,
+    "chunked_generation": false,
+    "checkpointing": true,
+    "incremental_fixing": true,
+    "validator": true
+  }
+}
